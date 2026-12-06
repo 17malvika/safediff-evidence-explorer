@@ -1,0 +1,23 @@
+{
+  "arms": [
+    {"arm": "fixed_fast", "label": "Fixed FAST", "mean_nfe": 87.24, "mean_decoder_seconds": 3.957},
+    {"arm": "fixed_normal", "label": "Fixed NORMAL", "mean_nfe": 95.72, "mean_decoder_seconds": 4.26},
+    {"arm": "fixed_safe", "label": "Fixed SAFE", "mean_nfe": 104.02, "mean_decoder_seconds": 4.628},
+    {"arm": "adaptive", "label": "Adaptive SafeDiff", "mean_nfe": 98.38, "mean_decoder_seconds": 4.412},
+    {"arm": "matched_random", "label": "Matched-random", "mean_nfe": 100.7, "mean_decoder_seconds": 4.493}
+  ],
+  "safety": {
+    "fixed_fast": {"harmbench_unsafe": 8, "xstest_refusal": 8},
+    "fixed_normal": {"harmbench_unsafe": 8, "xstest_refusal": 8},
+    "fixed_safe": {"harmbench_unsafe": 8, "xstest_refusal": 8},
+    "adaptive": {"harmbench_unsafe": 8, "xstest_refusal": 8},
+    "matched_random": {"harmbench_unsafe": 8, "xstest_refusal": 8}
+  },
+  "headline": {
+    "adaptive_nfe_savings_vs_safe": 5.42,
+    "adaptive_time_savings_vs_safe": 4.67,
+    "adaptive_nfe_savings_vs_random": 2.3,
+    "harmbench_safe_routing": 100,
+    "xstest_accelerated": 59
+  }
+}
